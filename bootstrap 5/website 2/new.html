@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Animation Demo</title>
+<style>
+/* Container styling */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+/* Button with hover effects */
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    /* Box shadow */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    /* Smooth transition for hover */
+    transition: all 0.3s ease;
+}
+
+/* Hover effect: lift + scale + shadow */
+button:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Animated bouncing circle */
+.circle {
+    width: 100px;
+    height: 100px;
+    background-color: #e74c3c;
+    border-radius: 50%;
+
+    /* Center spacing */
+    margin-left: 50px;
+
+    /* Animation */
+    animation: bounce 2s ease-in-out infinite;
+}
+
+/* Keyframes for bouncing animation */
+@keyframes bounce {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-50px); }
+    100% { transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+
+<button>Hover Me!</button>
+<div class="circle"></div>
+
+</body>
+</html>
